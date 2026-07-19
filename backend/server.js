@@ -53,7 +53,7 @@ const notifyOperators = async (event, isUpdate = false) => {
       if (op.telegramUsername) {
         const mapLink = `https://yandex.com/maps/?text=${encodeURIComponent(event.location)}`;
         let msg = `🔔 DIQQAT! Eslatma!\n\n` +
-          `Yangi vazifa ${isUpdate ? 'yangilandi' : 'qo\\'shildi'}!\n\n` +
+          `Yangi vazifa ${isUpdate ? 'yangilandi' : "qo'shildi"}!\n\n` +
           `📍 To'yxona: ${event.venue}\n` +
           `🗺 Manzil: ${event.location}\n` +
           `📹 Kamera soni: ${event.cameraCount || 1}\n` +
